@@ -29,7 +29,7 @@ Commands supported by the backend (client sends these as plain text over the web
 
 Normal messages (not starting with `/`) are stored and broadcast as `{ "type": "message", "id": <id>, "text": "<text>", "reply_to": null }`.
 
-Client behavior:
+Client Behavior:
 - On connection the server sends an `init` payload with current message history: `{ "type": "init", "messages": [ ... ] }`.
 - Clients should render messages, show reply previews when `reply_to` is present, and remove messages on `delete` events.
 
